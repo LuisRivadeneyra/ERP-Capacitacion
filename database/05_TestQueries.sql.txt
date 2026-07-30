@@ -1,0 +1,46 @@
+Listar todos los usuarioss ACTIVOS
+SELECT * FROM erp.cap_man_usuario_lis(0, '');
+----------------------------
+
+Buscar por nombre
+SELECT * FROM erp.cap_man_usuario_lis(0, 'luis');
+---------------------------
+
+Buscar por ID
+SELECT * FROM erp.cap_man_usuario_get(1);
+--------------------------
+
+Insertar
+SELECT * FROM erp.cap_man_usuario_ins(
+    'USR004',
+    'Cristian',
+    'correa',
+    'cristian@test.com',
+    '999444333',
+    'Dev',
+    1
+);
+-------------------------
+
+Actualizar
+SELECT * FROM erp.cap_man_usuario_upd(
+    1,
+    'USR001',
+    'Luis',
+    'Rivadeneyra',
+    'luis@test.com',
+    '999777333',
+    'Senior Dev',
+    1
+);
+
+-------------------------
+
+Eliminar
+SELECT * FROM erp.cap_man_usuario_del(4,1);
+
+--------------------
+Ver tabla completa lista de los usuarios ACTIVOS Y ELIMINADOS
+
+SELECT * FROM erp.cap_usuario;
+

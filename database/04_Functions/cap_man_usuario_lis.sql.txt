@@ -1,0 +1,25 @@
+CREATE OR REPLACE FUNCTION erp.cap_man_usuario_lis(
+    p_idusuario  INTEGER  DEFAULT 0,
+    p_filtro     VARCHAR  DEFAULT ''
+)
+RETURNS TABLE (
+    id_usuario INTEGER, codigo VARCHAR, nombres VARCHAR,
+    apellidos  VARCHAR, email  VARCHAR, telefono VARCHAR,
+    cargo      VARCHAR, flag_activo BOOLEAN,
+    aud_fecha_reg TIMESTAMP
+)
+LANGUAGE plpgsql AS $$
+BEGIN
+    RETURN QUERY
+    SELECT u.id_usuario, u.codigo, u.nombres, u.apellidos,
+           u.email, u.telefono, u.cargo, u.flag_activo, u.aud_fecha_reg
+    FROM erp.cap_usuario u
+    WHERE u.flag_activo = TRUE
+      AND (p_idusuario = 0 OR u.id_usuario = p_idusuario)
+      AND (p_filtro = '' OR
+		   u.nombres    ILIKE '%' || p_filtro || '%' OR
+           u.apellidos  ILIKE '%' || p_filtro || '%' OR
+           u.email      ILIKE '%' || p_filtro || '%' OR
+           u.codigo     ILIKE '%' || p_filtro || '%')
+    ORDER BY u.nombres;
+END; $$;

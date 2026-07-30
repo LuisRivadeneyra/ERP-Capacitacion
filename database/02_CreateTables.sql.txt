@@ -1,0 +1,14 @@
+CREATE TABLE IF NOT EXISTS erp.cap_usuario (
+    id_usuario      SERIAL          PRIMARY KEY,
+    codigo          VARCHAR(20)     NOT NULL UNIQUE,
+    nombres         VARCHAR(100)    NOT NULL,
+    apellidos       VARCHAR(100)    NOT NULL,
+    email           VARCHAR(150)    NOT NULL UNIQUE,
+    telefono        VARCHAR(20),
+    cargo           VARCHAR(100),
+    flag_activo     BOOLEAN         NOT NULL DEFAULT TRUE,
+    aud_usuario_reg INTEGER,
+    aud_fecha_reg   TIMESTAMP       DEFAULT CURRENT_TIMESTAMP,
+    aud_usuario_mod INTEGER,
+    aud_fecha_mod   TIMESTAMP
+);

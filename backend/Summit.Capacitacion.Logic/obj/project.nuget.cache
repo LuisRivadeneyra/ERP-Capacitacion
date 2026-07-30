@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "3fK0N/M6X6Q=",
+  "success": true,
+  "projectFilePath": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Logic\\Summit.Capacitacion.Logic.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\USUARIO\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\USUARIO\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.0\\microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\USUARIO\\.nuget\\packages\\npgsql\\8.0.8\\npgsql.8.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

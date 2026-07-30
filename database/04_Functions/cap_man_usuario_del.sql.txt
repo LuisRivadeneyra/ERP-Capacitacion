@@ -1,0 +1,28 @@
+CREATE OR REPLACE FUNCTION erp.cap_man_usuario_del(
+    p_idusuario   INTEGER,
+    p_aud_usuario INTEGER,
+    OUT p_success BOOLEAN,
+    OUT p_message TEXT
+)
+LANGUAGE plpgsql AS $$
+DECLARE
+    d_fecha_actual TIMESTAMP := CURRENT_TIMESTAMP;
+    d_rowcount     INTEGER   := 0;
+BEGIN
+    IF NOT EXISTS (SELECT 1 FROM erp.cap_usuario
+WHERE id_usuario = p_idusuario
+                   AND flag_activo = TRUE) THEN
+        p_message := 'EL USUARIO NO EXISTE O YA ESTÁ ELIMINADO';
+        p_success := false; RETURN;
+    END IF;
+
+    UPDATE erp.cap_usuario SET
+        flag_activo    = FALSE,
+        aud_usuario_mod = p_aud_usuario,
+        aud_fecha_mod   = d_fecha_actual
+    WHERE id_usuario = p_idusuario;
+
+    GET DIAGNOSTICS d_rowcount = ROW_COUNT;
+    p_success := d_rowcount > 0;
+    p_message := 'Usuario eliminado correctamente.';
+END; $$;

@@ -1,0 +1,16 @@
+CREATE OR REPLACE FUNCTION erp.cap_man_usuario_get(
+    p_idusuario INTEGER
+)
+RETURNS TABLE (
+    id_usuario INTEGER, codigo VARCHAR, nombres VARCHAR,
+    apellidos  VARCHAR, email  VARCHAR, telefono VARCHAR,
+    cargo VARCHAR, flag_activo BOOLEAN, aud_fecha_reg TIMESTAMP
+)
+LANGUAGE plpgsql AS $$
+BEGIN
+    RETURN QUERY
+    SELECT u.id_usuario, u.codigo, u.nombres, u.apellidos,
+           u.email, u.telefono, u.cargo, u.flag_activo, u.aud_fecha_reg
+    FROM erp.cap_usuario u
+    WHERE u.id_usuario = p_idusuario;
+END; $$;

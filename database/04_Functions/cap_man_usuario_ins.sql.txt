@@ -1,0 +1,56 @@
+CREATE OR REPLACE FUNCTION erp.cap_man_usuario_ins(
+    p_codigo      VARCHAR,
+    p_nombres     VARCHAR,
+    p_apellidos   VARCHAR,
+    p_email       VARCHAR,
+    p_telefono    VARCHAR,
+    p_cargo       VARCHAR,
+    p_aud_usuario INTEGER,
+    OUT p_success BOOLEAN,
+    OUT p_message TEXT,
+    OUT p_code    VARCHAR
+)
+LANGUAGE plpgsql AS $$
+DECLARE
+    d_fecha_actual TIMESTAMP := CURRENT_TIMESTAMP;
+    d_rowcount     INTEGER   := 0;
+    d_id_nuevo     INTEGER;
+BEGIN
+    -- 1. VALIDACIONES
+    IF p_nombres IS NULL OR TRIM(p_nombres) = '' THEN
+        p_message := 'El campo Nombres es obligatorio.';
+        p_success := false; RETURN;
+END IF;
+
+    IF p_email IS NULL OR TRIM(p_email) = '' THEN
+        p_message := 'El campo Email es obligatorio.';
+        p_success := false; RETURN;
+    END IF;
+
+    IF EXISTS (SELECT 1 FROM erp.cap_usuario
+               WHERE email = p_email) THEN
+        p_message := 'Ya existe un usuario con ese email.';
+        p_success := false; RETURN;
+    END IF;
+
+    IF EXISTS (SELECT 1 FROM erp.cap_usuario
+               WHERE codigo = p_codigo) THEN
+        p_message := 'El código ya existe.';
+        p_success := false; RETURN;
+    END IF;
+
+    -- 2. INSERCIÓN
+    INSERT INTO erp.cap_usuario
+        (codigo, nombres, apellidos, email, telefono, cargo,
+         flag_activo, aud_usuario_reg, aud_fecha_reg)
+    VALUES
+        (p_codigo, p_nombres, p_apellidos, p_email, p_telefono, p_cargo,
+         TRUE, p_aud_usuario, d_fecha_actual)
+    RETURNING id_usuario INTO d_id_nuevo;
+
+    GET DIAGNOSTICS d_rowcount = ROW_COUNT;
+    p_success := d_rowcount > 0;
+    p_message := CASE WHEN p_success THEN 'Usuario registrado correctamente.'
+                 ELSE 'No se pudo registrar el usuario.' END;
+    p_code    := d_id_nuevo::VARCHAR;
+END; $$;

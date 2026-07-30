@@ -1,0 +1,445 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8517E4E0-7F23-4BC2-91A5-5C54FC0FE735}|Summit.Capacitacion\\Summit.Capacitacion.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8517E4E0-7F23-4BC2-91A5-5C54FC0FE735}|Summit.Capacitacion\\Summit.Capacitacion.csproj|solutionrelative:summit.capacitacion\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8517E4E0-7F23-4BC2-91A5-5C54FC0FE735}|Summit.Capacitacion\\Summit.Capacitacion.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion\\summit.capacitacion.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8517E4E0-7F23-4BC2-91A5-5C54FC0FE735}|Summit.Capacitacion\\Summit.Capacitacion.csproj|solutionrelative:summit.capacitacion\\summit.capacitacion.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AC57755-68F2-4A1F-9AE9-0DB1D81AA83E}|Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion.entities\\dtos\\cap\\createcapusuariorequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AC57755-68F2-4A1F-9AE9-0DB1D81AA83E}|Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj|solutionrelative:summit.capacitacion.entities\\dtos\\cap\\createcapusuariorequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8517E4E0-7F23-4BC2-91A5-5C54FC0FE735}|Summit.Capacitacion\\Summit.Capacitacion.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion\\controllers\\capplantillacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8517E4E0-7F23-4BC2-91A5-5C54FC0FE735}|Summit.Capacitacion\\Summit.Capacitacion.csproj|solutionrelative:summit.capacitacion\\controllers\\capplantillacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224B4616-5AF7-4248-AB8B-2A0124F48C45}|Summit.Capacitacion.Data\\Summit.Capacitacion.Data.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion.data\\cap\\capplantilladata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224B4616-5AF7-4248-AB8B-2A0124F48C45}|Summit.Capacitacion.Data\\Summit.Capacitacion.Data.csproj|solutionrelative:summit.capacitacion.data\\cap\\capplantilladata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224B4616-5AF7-4248-AB8B-2A0124F48C45}|Summit.Capacitacion.Data\\Summit.Capacitacion.Data.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion.data\\cap\\capvariableplantilladata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224B4616-5AF7-4248-AB8B-2A0124F48C45}|Summit.Capacitacion.Data\\Summit.Capacitacion.Data.csproj|solutionrelative:summit.capacitacion.data\\cap\\capvariableplantilladata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A98BA3-C163-48B0-9372-EDB86CBB142C}|Summit.Capacitacion.Logic\\Summit.Capacitacion.Logic.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion.logic\\cap\\capvariableplantillalogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A98BA3-C163-48B0-9372-EDB86CBB142C}|Summit.Capacitacion.Logic\\Summit.Capacitacion.Logic.csproj|solutionrelative:summit.capacitacion.logic\\cap\\capvariableplantillalogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A98BA3-C163-48B0-9372-EDB86CBB142C}|Summit.Capacitacion.Logic\\Summit.Capacitacion.Logic.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion.logic\\cap\\capplantillalogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A98BA3-C163-48B0-9372-EDB86CBB142C}|Summit.Capacitacion.Logic\\Summit.Capacitacion.Logic.csproj|solutionrelative:summit.capacitacion.logic\\cap\\capplantillalogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224B4616-5AF7-4248-AB8B-2A0124F48C45}|Summit.Capacitacion.Data\\Summit.Capacitacion.Data.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion.data\\cap\\capusuariodata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224B4616-5AF7-4248-AB8B-2A0124F48C45}|Summit.Capacitacion.Data\\Summit.Capacitacion.Data.csproj|solutionrelative:summit.capacitacion.data\\cap\\capusuariodata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8517E4E0-7F23-4BC2-91A5-5C54FC0FE735}|Summit.Capacitacion\\Summit.Capacitacion.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion\\controllers\\capvariableplantillacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8517E4E0-7F23-4BC2-91A5-5C54FC0FE735}|Summit.Capacitacion\\Summit.Capacitacion.csproj|solutionrelative:summit.capacitacion\\controllers\\capvariableplantillacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A98BA3-C163-48B0-9372-EDB86CBB142C}|Summit.Capacitacion.Logic\\Summit.Capacitacion.Logic.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion.logic\\cap\\capusuariologic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A98BA3-C163-48B0-9372-EDB86CBB142C}|Summit.Capacitacion.Logic\\Summit.Capacitacion.Logic.csproj|solutionrelative:summit.capacitacion.logic\\cap\\capusuariologic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AC57755-68F2-4A1F-9AE9-0DB1D81AA83E}|Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion.entities\\cap\\capvariableplantilla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AC57755-68F2-4A1F-9AE9-0DB1D81AA83E}|Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj|solutionrelative:summit.capacitacion.entities\\cap\\capvariableplantilla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AC57755-68F2-4A1F-9AE9-0DB1D81AA83E}|Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion.entities\\cap\\capplantilla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AC57755-68F2-4A1F-9AE9-0DB1D81AA83E}|Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj|solutionrelative:summit.capacitacion.entities\\cap\\capplantilla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8517E4E0-7F23-4BC2-91A5-5C54FC0FE735}|Summit.Capacitacion\\Summit.Capacitacion.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion\\controllers\\capusuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8517E4E0-7F23-4BC2-91A5-5C54FC0FE735}|Summit.Capacitacion\\Summit.Capacitacion.csproj|solutionrelative:summit.capacitacion\\controllers\\capusuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AC57755-68F2-4A1F-9AE9-0DB1D81AA83E}|Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion.entities\\dtos\\common\\returnvalue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AC57755-68F2-4A1F-9AE9-0DB1D81AA83E}|Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj|solutionrelative:summit.capacitacion.entities\\dtos\\common\\returnvalue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AC57755-68F2-4A1F-9AE9-0DB1D81AA83E}|Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion.entities\\dtos\\common\\paginatedresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AC57755-68F2-4A1F-9AE9-0DB1D81AA83E}|Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj|solutionrelative:summit.capacitacion.entities\\dtos\\common\\paginatedresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AC57755-68F2-4A1F-9AE9-0DB1D81AA83E}|Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion.entities\\dtos\\common\\apiresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AC57755-68F2-4A1F-9AE9-0DB1D81AA83E}|Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj|solutionrelative:summit.capacitacion.entities\\dtos\\common\\apiresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AC57755-68F2-4A1F-9AE9-0DB1D81AA83E}|Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion.entities\\dtos\\cap\\updatecapusuariorequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AC57755-68F2-4A1F-9AE9-0DB1D81AA83E}|Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj|solutionrelative:summit.capacitacion.entities\\dtos\\cap\\updatecapusuariorequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AC57755-68F2-4A1F-9AE9-0DB1D81AA83E}|Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion.entities\\cap\\capusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AC57755-68F2-4A1F-9AE9-0DB1D81AA83E}|Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj|solutionrelative:summit.capacitacion.entities\\cap\\capusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8517E4E0-7F23-4BC2-91A5-5C54FC0FE735}|Summit.Capacitacion\\Summit.Capacitacion.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8517E4E0-7F23-4BC2-91A5-5C54FC0FE735}|Summit.Capacitacion\\Summit.Capacitacion.csproj|solutionrelative:summit.capacitacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A98BA3-C163-48B0-9372-EDB86CBB142C}|Summit.Capacitacion.Logic\\Summit.Capacitacion.Logic.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion.logic\\summit.capacitacion.logic.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{02A98BA3-C163-48B0-9372-EDB86CBB142C}|Summit.Capacitacion.Logic\\Summit.Capacitacion.Logic.csproj|solutionrelative:summit.capacitacion.logic\\summit.capacitacion.logic.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AC57755-68F2-4A1F-9AE9-0DB1D81AA83E}|Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion.entities\\summit.capacitacion.entities.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1AC57755-68F2-4A1F-9AE9-0DB1D81AA83E}|Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj|solutionrelative:summit.capacitacion.entities\\summit.capacitacion.entities.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224B4616-5AF7-4248-AB8B-2A0124F48C45}|Summit.Capacitacion.Data\\Summit.Capacitacion.Data.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion.data\\summit.capacitacion.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{224B4616-5AF7-4248-AB8B-2A0124F48C45}|Summit.Capacitacion.Data\\Summit.Capacitacion.Data.csproj|solutionrelative:summit.capacitacion.data\\summit.capacitacion.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A98BA3-C163-48B0-9372-EDB86CBB142C}|Summit.Capacitacion.Logic\\Summit.Capacitacion.Logic.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion.logic\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A98BA3-C163-48B0-9372-EDB86CBB142C}|Summit.Capacitacion.Logic\\Summit.Capacitacion.Logic.csproj|solutionrelative:summit.capacitacion.logic\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224B4616-5AF7-4248-AB8B-2A0124F48C45}|Summit.Capacitacion.Data\\Summit.Capacitacion.Data.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion.data\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224B4616-5AF7-4248-AB8B-2A0124F48C45}|Summit.Capacitacion.Data\\Summit.Capacitacion.Data.csproj|solutionrelative:summit.capacitacion.data\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AC57755-68F2-4A1F-9AE9-0DB1D81AA83E}|Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj|d:\\proyectos cv\\summit usuarios api\\summit.capacitacion\\summit.capacitacion.entities\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AC57755-68F2-4A1F-9AE9-0DB1D81AA83E}|Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj|solutionrelative:summit.capacitacion.entities\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CapPlantillaController.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion\\Controllers\\CapPlantillaController.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion\\Controllers\\CapPlantillaController.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion\\Controllers\\CapPlantillaController.cs",
+              "RelativeToolTip": "Summit.Capacitacion\\Controllers\\CapPlantillaController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAUwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T06:31:13.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CapVariablePlantillaLogic.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Logic\\Cap\\CapVariablePlantillaLogic.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion.Logic\\Cap\\CapVariablePlantillaLogic.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Logic\\Cap\\CapVariablePlantillaLogic.cs",
+              "RelativeToolTip": "Summit.Capacitacion.Logic\\Cap\\CapVariablePlantillaLogic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T06:29:47.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion\\appsettings.json",
+              "RelativeDocumentMoniker": "Summit.Capacitacion\\appsettings.json",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion\\appsettings.json",
+              "RelativeToolTip": "Summit.Capacitacion\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-12T06:01:00.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateCapUsuarioRequestDto.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Entities\\Dtos\\Cap\\CreateCapUsuarioRequestDto.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion.Entities\\Dtos\\Cap\\CreateCapUsuarioRequestDto.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Entities\\Dtos\\Cap\\CreateCapUsuarioRequestDto.cs",
+              "RelativeToolTip": "Summit.Capacitacion.Entities\\Dtos\\Cap\\CreateCapUsuarioRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T06:24:08.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Summit.Capacitacion.csproj",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion\\Summit.Capacitacion.csproj",
+              "RelativeDocumentMoniker": "Summit.Capacitacion\\Summit.Capacitacion.csproj",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion\\Summit.Capacitacion.csproj",
+              "RelativeToolTip": "Summit.Capacitacion\\Summit.Capacitacion.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-12T02:55:53.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CapVariablePlantillaData.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Data\\Cap\\CapVariablePlantillaData.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion.Data\\Cap\\CapVariablePlantillaData.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Data\\Cap\\CapVariablePlantillaData.cs",
+              "RelativeToolTip": "Summit.Capacitacion.Data\\Cap\\CapVariablePlantillaData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T06:19:42.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CapPlantillaData.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Data\\Cap\\CapPlantillaData.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion.Data\\Cap\\CapPlantillaData.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Data\\Cap\\CapPlantillaData.cs",
+              "RelativeToolTip": "Summit.Capacitacion.Data\\Cap\\CapPlantillaData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T06:18:17.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CapPlantillaLogic.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Logic\\Cap\\CapPlantillaLogic.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion.Logic\\Cap\\CapPlantillaLogic.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Logic\\Cap\\CapPlantillaLogic.cs",
+              "RelativeToolTip": "Summit.Capacitacion.Logic\\Cap\\CapPlantillaLogic.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAADgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T06:28:31.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CapVariablePlantillaController.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion\\Controllers\\CapVariablePlantillaController.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion\\Controllers\\CapVariablePlantillaController.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion\\Controllers\\CapVariablePlantillaController.cs",
+              "RelativeToolTip": "Summit.Capacitacion\\Controllers\\CapVariablePlantillaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T06:32:18.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CapUsuarioLogic.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Logic\\Cap\\CapUsuarioLogic.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion.Logic\\Cap\\CapUsuarioLogic.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Logic\\Cap\\CapUsuarioLogic.cs",
+              "RelativeToolTip": "Summit.Capacitacion.Logic\\Cap\\CapUsuarioLogic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T05:26:42.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CapVariablePlantilla.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Entities\\Cap\\CapVariablePlantilla.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion.Entities\\Cap\\CapVariablePlantilla.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Entities\\Cap\\CapVariablePlantilla.cs",
+              "RelativeToolTip": "Summit.Capacitacion.Entities\\Cap\\CapVariablePlantilla.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T06:16:33.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CapUsuarioData.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Data\\Cap\\CapUsuarioData.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion.Data\\Cap\\CapUsuarioData.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Data\\Cap\\CapUsuarioData.cs",
+              "RelativeToolTip": "Summit.Capacitacion.Data\\Cap\\CapUsuarioData.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAIwI0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T05:25:15.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CapPlantilla.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Entities\\Cap\\CapPlantilla.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion.Entities\\Cap\\CapPlantilla.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Entities\\Cap\\CapPlantilla.cs",
+              "RelativeToolTip": "Summit.Capacitacion.Entities\\Cap\\CapPlantilla.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T06:16:03.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ReturnValue.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Entities\\Dtos\\Common\\ReturnValue.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion.Entities\\Dtos\\Common\\ReturnValue.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Entities\\Dtos\\Common\\ReturnValue.cs",
+              "RelativeToolTip": "Summit.Capacitacion.Entities\\Dtos\\Common\\ReturnValue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T06:31:30.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CapUsuarioController.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion\\Controllers\\CapUsuarioController.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion\\Controllers\\CapUsuarioController.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion\\Controllers\\CapUsuarioController.cs",
+              "RelativeToolTip": "Summit.Capacitacion\\Controllers\\CapUsuarioController.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAAALIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T05:31:31.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PaginatedResponseDto.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Entities\\Dtos\\Common\\PaginatedResponseDto.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion.Entities\\Dtos\\Common\\PaginatedResponseDto.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Entities\\Dtos\\Common\\PaginatedResponseDto.cs",
+              "RelativeToolTip": "Summit.Capacitacion.Entities\\Dtos\\Common\\PaginatedResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T06:48:13.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ApiResponseDto.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Entities\\Dtos\\Common\\ApiResponseDto.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion.Entities\\Dtos\\Common\\ApiResponseDto.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Entities\\Dtos\\Common\\ApiResponseDto.cs",
+              "RelativeToolTip": "Summit.Capacitacion.Entities\\Dtos\\Common\\ApiResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T06:47:25.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UpdateCapUsuarioRequestDto.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Entities\\Dtos\\Cap\\UpdateCapUsuarioRequestDto.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion.Entities\\Dtos\\Cap\\UpdateCapUsuarioRequestDto.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Entities\\Dtos\\Cap\\UpdateCapUsuarioRequestDto.cs",
+              "RelativeToolTip": "Summit.Capacitacion.Entities\\Dtos\\Cap\\UpdateCapUsuarioRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T06:24:21.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CapUsuario.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Entities\\Cap\\CapUsuario.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion.Entities\\Cap\\CapUsuario.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Entities\\Cap\\CapUsuario.cs",
+              "RelativeToolTip": "Summit.Capacitacion.Entities\\Cap\\CapUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T05:23:59.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion\\Program.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion\\Program.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion\\Program.cs",
+              "RelativeToolTip": "Summit.Capacitacion\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T02:58:26.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Summit.Capacitacion.Logic.csproj",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Logic\\Summit.Capacitacion.Logic.csproj",
+              "RelativeDocumentMoniker": "Summit.Capacitacion.Logic\\Summit.Capacitacion.Logic.csproj",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Logic\\Summit.Capacitacion.Logic.csproj",
+              "RelativeToolTip": "Summit.Capacitacion.Logic\\Summit.Capacitacion.Logic.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-12T02:57:20.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Summit.Capacitacion.Entities.csproj",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj",
+              "RelativeDocumentMoniker": "Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj",
+              "RelativeToolTip": "Summit.Capacitacion.Entities\\Summit.Capacitacion.Entities.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-12T05:23:26.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Summit.Capacitacion.Data.csproj",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Data\\Summit.Capacitacion.Data.csproj",
+              "RelativeDocumentMoniker": "Summit.Capacitacion.Data\\Summit.Capacitacion.Data.csproj",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Data\\Summit.Capacitacion.Data.csproj",
+              "RelativeToolTip": "Summit.Capacitacion.Data\\Summit.Capacitacion.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-12T02:57:49.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Logic\\Class1.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion.Logic\\Class1.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Logic\\Class1.cs",
+              "RelativeToolTip": "Summit.Capacitacion.Logic\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T02:52:36.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Data\\Class1.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion.Data\\Class1.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Data\\Class1.cs",
+              "RelativeToolTip": "Summit.Capacitacion.Data\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T02:51:25.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Entities\\Class1.cs",
+              "RelativeDocumentMoniker": "Summit.Capacitacion.Entities\\Class1.cs",
+              "ToolTip": "D:\\Proyectos CV\\SUMMIT USUARIOS API\\Summit.Capacitacion\\Summit.Capacitacion.Entities\\Class1.cs",
+              "RelativeToolTip": "Summit.Capacitacion.Entities\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T02:31:48.723Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

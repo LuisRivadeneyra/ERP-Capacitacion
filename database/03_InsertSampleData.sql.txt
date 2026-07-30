@@ -1,0 +1,41 @@
+INSERT INTO erp.cap_usuario
+(
+    codigo,
+    nombres,
+    apellidos,
+    email,
+    telefono,
+    cargo,
+    aud_usuario_reg
+)
+VALUES
+(
+    'USR001',
+    'Juan',
+    'Pérez',
+    'juan@example.com',
+    '999888777',
+    'Administrador',
+    1
+);
+
+INSERT INTO erp.cap_usuario
+(
+    codigo,
+    nombres,
+    apellidos,
+    email,
+    telefono,
+    cargo,
+    aud_usuario_reg
+)
+VALUES
+(
+    'USR002',
+    'María',
+    'Gómez',
+    'maria@example.com',
+    '999444111',
+    'Supervisor',
+    1
+);
